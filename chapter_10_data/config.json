@@ -1,0 +1,15 @@
+{
+    "material": {
+        "E": 200000000000.0,
+        "nu": 0.3,
+        "density": 7850
+    },
+    "mesh": {
+        "elements": 100,
+        "length": 2.0
+    },
+    "solver": {
+        "tolerance": 1e-08,
+        "max_iterations": 1000
+    }
+}

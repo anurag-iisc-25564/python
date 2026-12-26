@@ -1,0 +1,3 @@
+Stress = 250 MPa
+Strain = 0.00125
+Temperature = 300 K
